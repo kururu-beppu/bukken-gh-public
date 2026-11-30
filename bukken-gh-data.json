@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "center": [
   33.2845594,
   131.5041603
@@ -66,6 +66,26 @@
    "is_new": false
   },
   {
+   "id": "gh:別府市亀川四の湯町|山則ビル",
+   "name": "山則ビル",
+   "address": "別府市亀川四の湯町",
+   "rent_min": 6.5,
+   "rent_max": 6.5,
+   "area_m2": 80.0,
+   "floor": 2,
+   "walk": 12,
+   "kind": "アパート",
+   "dist_m": 4187,
+   "lat": 33.320782,
+   "lon": 131.491867,
+   "sources": [
+    "LIXIL"
+   ],
+   "url": "https://www.family-h.jp/rent/city/44202/",
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
    "id": "gh:別府市石垣東３丁目|おかたマンション",
    "name": "おかたマンション",
    "address": "別府市石垣東３丁目",
@@ -84,6 +104,26 @@
    "url": "https://www.family-h.jp/rent/city/44202/",
    "first_seen": "2026-09-10",
    "is_new": false
+  },
+  {
+   "id": "gh:別府市石垣東２丁目|コーポ安部",
+   "name": "コーポ安部",
+   "address": "別府市石垣東２丁目",
+   "rent_min": 4.5,
+   "rent_max": 4.5,
+   "area_m2": 72.2,
+   "floor": 2,
+   "walk": 20,
+   "kind": "アパート",
+   "dist_m": 961,
+   "lat": 33.291637,
+   "lon": 131.49823,
+   "sources": [
+    "LIXIL"
+   ],
+   "url": "https://www.family-h.jp/rent/city/44202/",
+   "first_seen": "2026-12-01",
+   "is_new": true
   },
   {
    "id": "gh:別府市上人西|上人戸建",
