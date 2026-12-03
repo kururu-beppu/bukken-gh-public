@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "center": [
   33.2845594,
   131.5041603
@@ -304,6 +304,26 @@
    "url": "https://www.family-h.jp/rent/city/44202/",
    "first_seen": "2026-09-10",
    "is_new": false
+  },
+  {
+   "id": "gh:別府市上野口町|第１藤屋ビル",
+   "name": "第１藤屋ビル",
+   "address": "別府市上野口町",
+   "rent_min": 4.9,
+   "rent_max": 4.9,
+   "area_m2": 63.0,
+   "floor": 1,
+   "walk": 14,
+   "kind": "マンション",
+   "dist_m": 1236,
+   "lat": 33.287029,
+   "lon": 131.491196,
+   "sources": [
+    "LIXIL"
+   ],
+   "url": "https://www.family-h.jp/rent/city/44202/",
+   "first_seen": "2026-12-04",
+   "is_new": true
   },
   {
    "id": "gh:別府市東荘園６丁目|東荘園６丁目戸建貸家",
