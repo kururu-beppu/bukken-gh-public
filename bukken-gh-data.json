@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "center": [
   33.2845594,
   131.5041603
@@ -92,7 +92,7 @@
    "rent_min": 8.5,
    "rent_max": 8.5,
    "area_m2": 75.41,
-   "floor": 5,
+   "floor": 4,
    "walk": 22,
    "kind": "マンション",
    "dist_m": 1130,
@@ -266,6 +266,26 @@
    "is_new": false
   },
   {
+   "id": "gh:別府市石垣西９丁目|レジデンス桐ノ木　Ⅰ",
+   "name": "レジデンス桐ノ木　Ⅰ",
+   "address": "別府市石垣西９丁目",
+   "rent_min": 5.65,
+   "rent_max": 5.65,
+   "area_m2": 65.64,
+   "floor": 2,
+   "walk": 3,
+   "kind": "アパート",
+   "dist_m": 2314,
+   "lat": 33.303059,
+   "lon": 131.492752,
+   "sources": [
+    "LIXIL"
+   ],
+   "url": "https://www.family-h.jp/rent/city/44202/",
+   "first_seen": "2026-12-05",
+   "is_new": true
+  },
+  {
    "id": "gh:別府市京町|ヴィラ・フィオーレ",
    "name": "ヴィラ・フィオーレ",
    "address": "別府市京町",
@@ -323,7 +343,7 @@
    ],
    "url": "https://www.family-h.jp/rent/city/44202/",
    "first_seen": "2026-12-04",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "gh:別府市東荘園６丁目|東荘園６丁目戸建貸家",
@@ -363,26 +383,6 @@
    ],
    "url": "https://www.family-h.jp/rent/city/44202/",
    "first_seen": "2026-09-10",
-   "is_new": false
-  },
-  {
-   "id": "gh:別府市内竈|アプローズ",
-   "name": "アプローズ",
-   "address": "別府市内竈",
-   "rent_min": 6.45,
-   "rent_max": 6.45,
-   "area_m2": 60.5,
-   "floor": 2,
-   "walk": 9,
-   "kind": "アパート",
-   "dist_m": 5955,
-   "lat": 33.334042,
-   "lon": 131.479645,
-   "sources": [
-    "LIXIL"
-   ],
-   "url": "https://www.family-h.jp/rent/city/44202/",
-   "first_seen": "2026-11-18",
    "is_new": false
   },
   {
