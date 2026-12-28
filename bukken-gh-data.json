@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "center": [
   33.2845594,
   131.5041603
@@ -224,6 +224,26 @@
    "url": "https://www.family-h.jp/rent/city/44202/",
    "first_seen": "2026-10-02",
    "is_new": false
+  },
+  {
+   "id": "gh:別府市石垣東７丁目|サンフローラ",
+   "name": "サンフローラ",
+   "address": "別府市石垣東７丁目",
+   "rent_min": 6.0,
+   "rent_max": 6.0,
+   "area_m2": 66.0,
+   "floor": 4,
+   "walk": 25,
+   "kind": "アパート",
+   "dist_m": 1823,
+   "lat": 33.300011,
+   "lon": 131.497589,
+   "sources": [
+    "LIXIL"
+   ],
+   "url": "https://www.family-h.jp/rent/city/44202/",
+   "first_seen": "2026-12-29",
+   "is_new": true
   },
   {
    "id": "gh:別府市石垣西９丁目|レジデンス桐ノ木　Ⅰ",
